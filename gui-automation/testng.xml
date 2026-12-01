@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="GUI Test Suite">
+    <listeners>
+        <listener class-name="com.assessment.gui.listeners.ScreenshotListener"/>
+    </listeners>
+    <test name="the-internet GUI Tests">
+        <classes>
+            <class name="com.assessment.gui.tests.FileUploadTest"/>
+            <class name="com.assessment.gui.tests.DynamicLoadingTest"/>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,13 @@
+{
+  "fileUpload": [
+    {
+      "fileName": "test-image.png",
+      "expectedHeader": "File Uploaded!"
+    }
+  ],
+  "dynamicLoading": [
+    {
+      "expectedText": "Hello World!"
+    }
+  ]
+}

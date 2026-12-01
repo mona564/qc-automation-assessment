@@ -1,0 +1,24 @@
+{
+  "newBooks": [
+    {
+      "id": 501,
+      "title": "Automation Testing with Java",
+      "description": "A practical guide to clean test automation",
+      "pageCount": 320,
+      "excerpt": "Clean tests are readable tests.",
+      "publishDate": "2026-01-15T10:00:00"
+    }
+  ],
+  "updatedBooks": [
+    {
+      "id": 1,
+      "title": "Book 1 - Updated Title",
+      "description": "Updated description",
+      "pageCount": 150,
+      "excerpt": "Updated excerpt",
+      "publishDate": "2026-02-20T09:30:00"
+    }
+  ],
+  "existingBookIds": [1],
+  "nonExistingBookIds": [999999]
+}
